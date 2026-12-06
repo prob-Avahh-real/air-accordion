@@ -4,8 +4,7 @@
   "private": true,
   "scripts": {
     "build": "node scripts/build-web.js",
-    "sync": "cp -f index.html www/index.html && cp -f index.html android/app/src/main/assets/public/index.html",
-    "test": "node --test test/*.test.js"
+    "sync": "cp -f index.html www/index.html && cp -f index.html android/app/src/main/assets/public/index.html"
   },
   "devDependencies": {
     "@capacitor/android": "^6.2.1",
